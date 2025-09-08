@@ -1,0 +1,20 @@
+#app {
+  display: grid;
+  grid-template-columns: 32.8fr 67.2fr;
+
+  height: 100vh;
+  overflow: hidden;
+
+  background-color: var(--shape-background);
+
+  padding: 1.25rem;
+  gap: 1.25rem;
+}
+
+aside {
+  background: url('../assets/Background.jpg') no-repeat center/cover;
+}
+
+main {
+  background: var(--shape-body);
+}
