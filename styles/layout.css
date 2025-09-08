@@ -28,12 +28,12 @@ aside {
       display: grid;
       gap: 0.25rem;
 
-      h2 {
+      & h2 {
         font: normal 2.5rem 'Leckerli One';
         color: var(--pink);
       }
 
-      p {
+      & p {
         font: lighter 1rem/1.5rem 'Open Sans';
         color: var(--text-heading);
       }
@@ -43,4 +43,17 @@ aside {
 
 main {
   background: var(--shape-body);
+
+  padding: 5rem 8.125rem;
+  overflow-y: auto;
+
+  & #main-container {
+    display: grid;
+    gap: 2.5rem;
+
+    & h1 {
+      font: var(--heading-md);
+      color: var(--text-heading);
+    }
+  }
 }

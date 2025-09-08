@@ -1,0 +1,19 @@
+form {
+  display: grid;
+  gap: 3rem;
+}
+
+fieldset {
+  border: none;
+}
+
+legend {
+  display: flex;
+  gap: .75rem;
+  align-items: center;
+
+  & h3 {
+    font: var(--heading-sm);
+    color: var(--text-heading);
+  }
+}
