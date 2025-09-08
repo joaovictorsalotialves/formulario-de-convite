@@ -13,6 +13,32 @@
 
 aside {
   background: url('../assets/Background.jpg') no-repeat center/cover;
+
+  padding: 2rem;
+
+  & #aside-container {
+    display: grid;
+    gap: 1rem;
+
+    & img {
+      width: 3rem;
+    }
+
+    & #aside-text {
+      display: grid;
+      gap: 0.25rem;
+
+      h2 {
+        font: normal 2.5rem 'Leckerli One';
+        color: var(--pink);
+      }
+
+      p {
+        font: lighter 1rem/1.5rem 'Open Sans';
+        color: var(--text-heading);
+      }
+    }
+  }
 }
 
 main {

@@ -34,3 +34,8 @@
   --body-sm: 500 .875rem/1.5rem 'Open Sans';
   --body-xs: 500 .75rem/1.5rem 'Open Sans';
 }
+
+img {
+  max-width: 100%;
+  height: auto;
+}
