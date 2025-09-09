@@ -1,0 +1,40 @@
+input,
+textarea {
+  appearance: none;
+  width: 100%;
+  border-radius: .5rem;
+
+  resize: none;
+
+  border: 2px solid transparent;
+  outline: 1px solid var(--input-stroke);
+  background: var(--input-base);
+
+  padding: .75rem 1rem;
+
+  font: var(--body-md);
+
+  color: var(--text-heading);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--input-placeholder);
+}
+
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  opacity: 0;
+}
+
+input:focus,
+textarea:focus,
+input[type="datetime-local"]:focus-within {
+  border-color: var(--brand-light);
+  /* Fixes a rendering issue in some browsers */
+  outline-offset: .1px;
+}
+
+label {
+  font: var(--body-sm);
+  color: var(--text-body);
+}

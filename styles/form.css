@@ -1,3 +1,5 @@
+@import url('./fields/input.css');
+
 form {
   display: grid;
   gap: 3rem;
@@ -12,8 +14,29 @@ legend {
   gap: .75rem;
   align-items: center;
 
+  margin-bottom: 1.5rem;
+
   & h3 {
     font: var(--heading-sm);
     color: var(--text-heading);
   }
+}
+
+.input-wrapper,
+.textarea-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+
+.textarea-wrapper {
+  margin-top: 1rem;
+}
+
+.grid-columns-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+
+  margin-top: 1rem;
 }

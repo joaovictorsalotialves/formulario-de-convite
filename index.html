@@ -37,6 +37,40 @@
               <img src="assets/icons/calendar.svg" alt="Ícone de calendario">
               <h3>Sobre o evento</h3>
             </legend>
+
+            <div class="input-wrapper">
+              <label for="title">Título</label>
+              <input type="text" name="title" id="title" placeholder="Nome do evento">
+            </div>
+
+            <div class="grid-columns-2">
+              <div class="input-wrapper">
+                <label for="start-time">Início</label>
+                <input type="datetime-local" name="start-time" id="start-time">
+              </div>
+
+              <div class="input-wrapper">
+                <label for="end-time">Fim</label>
+                <input type="datetime-local" name="end-time" id="end-time">
+              </div>
+            </div>
+
+            <div class="grid-columns-2">
+              <div class="input-wrapper">
+
+              </div>
+
+              <div class="input-wrapper">
+                <label for="location">Local</label>
+                <input type="text" name="location" id="location" placeholder="Link ou endereço">
+              </div>
+            </div>
+
+            <div class="textarea-wrapper">
+              <label for="description">Descrição</label>
+              <textarea id="description" name="description" cols="30" rows="5"
+                placeholder="Escreva sobre os detalhes do evento"></textarea>
+            </div>
           </fieldset>
 
           <fieldset class="customization">
