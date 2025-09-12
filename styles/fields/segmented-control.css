@@ -1,0 +1,48 @@
+.segmented-control-wrapper {
+  display: flex;
+  gap: .25rem;
+
+  border: 2px solid transparent;
+  outline: 1px solid var(--input-stroke);
+  background: var(--input-base);
+
+  padding: .25rem;
+
+  border-radius: 0.5rem;
+
+  font: var(--body-sm);
+  font-weight: normal;
+
+  color: var(--text-body);
+}
+
+.segmented-control-inner {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+
+  padding: .5rem .75rem;
+  border-radius: .3rem;
+
+  position: relative;
+
+  & input,
+  & input:focus,
+  & input:hover {
+    all: unset;
+    position: absolute;
+    inset: 0;
+  }
+
+  &:has(:checked) {
+    background-color: var(--shape-button);
+    font-weight: bold;
+    color: var(--text-heading);
+
+    & svg path {
+      fill: var(--brand-light);
+    }
+  }
+}
