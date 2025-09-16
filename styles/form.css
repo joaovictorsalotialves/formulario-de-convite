@@ -1,6 +1,7 @@
 @import url('./fields/input.css');
 @import url('./fields/segmented-control.css');
 @import url('./fields/color-selection.css');
+@import url('./fields/theme-selection.css');
 
 form {
   display: grid;
@@ -29,6 +30,10 @@ legend {
   display: flex;
   flex-direction: column;
   gap: .75rem;
+}
+
+#customization .input-wrapper+.input-wrapper {
+  margin-top: 1rem;
 }
 
 .textarea-wrapper {
