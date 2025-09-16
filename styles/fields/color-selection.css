@@ -1,0 +1,77 @@
+.color-selection-wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.color-selection-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 2.5rem;
+  height: 2.5rem;
+
+  padding: .25rem;
+  border-radius: 999px;
+
+  border: 2px solid transparent;
+  background-color: var(--shape-button);
+
+  transition: all .2s;
+
+  position: relative;
+
+  & input,
+  & input:focus,
+  & input:hover {
+    all: unset;
+    position: absolute;
+    inset: 0;
+  }
+
+  &:has(:checked) {
+    border: 2px solid var(--brand-light);
+  }
+
+  & .color {
+    width: 100%;
+    height: 100%;
+    border-radius: 999px;
+
+    &#color-navy {
+      background-color: var(--navy);
+    }
+
+    &#color-purple {
+      background-color: var(--purple);
+    }
+
+    &#color-fuschia {
+      background-color: var(--fuschia);
+    }
+
+    &#color-pink {
+      background-color: var(--pink);
+    }
+
+    &#color-orange {
+      background-color: var(--orange);
+    }
+
+    &#color-yellow {
+      background-color: var(--yellow);
+    }
+
+    &#color-lime {
+      background-color: var(--lime);
+    }
+
+    &#color-green {
+      background-color: var(--green);
+    }
+
+    &#color-cyan {
+      background-color: var(--cyan);
+    }
+  }
+}
