@@ -2,6 +2,7 @@
 @import url('./fields/segmented-control.css');
 @import url('./fields/color-selection.css');
 @import url('./fields/theme-selection.css');
+@import url('./fields/switch-toggle.css');
 
 form {
   display: grid;
@@ -32,18 +33,24 @@ legend {
   gap: .75rem;
 }
 
-#customization .input-wrapper+.input-wrapper {
-  margin-top: 1rem;
+#about-event {
+  display: grid;
+  gap: 1rem;
 }
 
-.textarea-wrapper {
-  margin-top: 1rem;
+#customization {
+  display: grid;
+  gap: 1.75rem;
 }
 
 .grid-columns-2 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1rem;
+}
 
-  margin-top: 1rem;
+.grid-template-1-2 {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
 }
