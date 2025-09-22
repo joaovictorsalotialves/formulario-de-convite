@@ -1,0 +1,41 @@
+input[type="file"] {
+  all: unset;
+
+  width: 100%;
+  color: var(--input-placeholder);
+
+  font: var(--body-md);
+  font-weight: normal;
+}
+
+input[type="file"]::file-selector-button {
+  display: none;
+}
+
+.input-file-wrapper {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+
+  & .button-input-file {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+
+    padding: 0.25rem 1.5rem;
+    border-radius: .5rem;
+
+    height: 2.5rem;
+
+    background: var(--shape-button);
+    color: var(--text-heading);
+
+    font: var(--body-sm);
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: background-color .2s;
+  }
+}

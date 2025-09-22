@@ -3,6 +3,7 @@
 @import url('./fields/color-selection.css');
 @import url('./fields/theme-selection.css');
 @import url('./fields/switch-toggle.css');
+@import url('./fields/input-file.css');
 
 form {
   display: grid;
