@@ -1,4 +1,5 @@
 @import url('./fields/input.css');
+@import url('./fields/checkbox.css');
 @import url('./fields/segmented-control.css');
 @import url('./fields/color-selection.css');
 @import url('./fields/theme-selection.css');
@@ -59,4 +60,12 @@ legend {
   display: grid;
   grid-template-columns: 1fr 2fr;
   gap: 1rem;
+}
+
+.checkbox-container {
+  display: grid;
+  gap: .25rem;
+
+  border-top: 1px solid var(--input-stroke);
+  padding-top: 2.5rem;
 }

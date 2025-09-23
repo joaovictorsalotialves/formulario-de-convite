@@ -1,0 +1,40 @@
+.checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+
+  position: relative;
+
+  & span {
+    font: var(--body-sm);
+    font-weight: 400;
+    color: var(--text-heading);
+
+    & strong {
+      font-weight: 700;
+      text-decoration: underline;
+      color: var(--brand-light);
+    }
+  }
+
+  & input,
+  & input:focus,
+  & input:hover {
+    all: unset;
+    position: absolute;
+    inset: 0;
+  }
+
+  & .checkbox-image {
+    flex: 0 0 1.25rem;
+    height: 1.25rem;
+
+    background-image: url('../../assets/icons/checkbox-default.svg');
+  }
+
+  &:has(:checked) {
+    .checkbox-image {
+      background-image: url('../../assets/icons/checkbox-checked.svg');
+    }
+  }
+}
