@@ -44,6 +44,11 @@ legend {
   gap: 1.75rem;
 }
 
+#contact {
+  display: grid;
+  gap: 1rem;
+}
+
 .grid-columns-2 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
