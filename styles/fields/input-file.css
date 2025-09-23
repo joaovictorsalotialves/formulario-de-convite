@@ -38,4 +38,8 @@ input[type="file"]::file-selector-button {
 
     transition: background-color .2s;
   }
+
+  & .button-input-file:hover {
+    background: var(--shape-hover);
+  }
 }

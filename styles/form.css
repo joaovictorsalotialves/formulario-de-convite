@@ -5,6 +5,7 @@
 @import url('./fields/theme-selection.css');
 @import url('./fields/switch-toggle.css');
 @import url('./fields/input-file.css');
+@import url('./fields/button.css');
 
 form {
   display: grid;

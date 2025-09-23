@@ -1,0 +1,32 @@
+.button-container {
+  display: flex;
+  justify-content: flex-end;
+
+  & .button-submit {
+    all: unset;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .75rem;
+
+    padding: 0.25rem 1.25rem;
+    border-radius: .5rem;
+
+    height: 2.5rem;
+
+    background: var(--brand-dark);
+    color: var(--text-heading);
+
+    font: var(--body-sm);
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: background-color .2s;
+  }
+
+  & .button-submit:hover {
+    background: var(--brand-mid);
+  }
+}
